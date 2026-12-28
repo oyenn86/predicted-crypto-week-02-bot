@@ -2,6 +2,7 @@
 
 The make.fun grader runs this twice in a network-isolated sandbox and
 requires byte-identical output; the copy is verbatim, so it is.
+Gate: PREDICTED.json must exist beside main.py (or at /bot/PREDICTED.json) before submit.
 """
 
 from __future__ import annotations
