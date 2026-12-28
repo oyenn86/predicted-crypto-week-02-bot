@@ -16,7 +16,7 @@ from dataclasses import dataclass
 ASSETS = ("BTC-USD", "ETH-USD", "SOL-USD")
 MAX_GROSS = 0.35          # max fraction of equity invested in total
 MAX_PER_ASSET = 0.15      # max fraction of equity in one coin
-REBALANCE_BAND = 0.0075   # ignore deviations below 0.75% of equity
+REBALANCE_BAND = 0.0015   # ignore deviations below 0.15% of equity
 MIN_ORDER_USD = 100.0     # skip dust orders
 TRANCHES = 4              # staged entry slices per asset (12 fills total)
 DD_HALVE = 0.03           # drawdown from peak that halves all targets
